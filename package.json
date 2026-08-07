@@ -1,0 +1,15 @@
+{
+  "name": "gb-core",
+  "version": "0.1.0",
+  "description": "A from-scratch Game Boy (DMG) emulator in Rust -> WebAssembly, plus a reverse-engineered ROM dumper for the Epilogue GB Operator.",
+  "license": "MIT",
+  "type": "commonjs",
+  "scripts": {
+    "serve": "node serve.js",
+    "dump": "node dump-rom.js",
+    "test": "node run-test.js"
+  },
+  "dependencies": {
+    "serialport": "^13.0.0"
+  }
+}

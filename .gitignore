@@ -1,0 +1,17 @@
+# deps + build artifacts
+node_modules/
+gb-core/target/
+
+# never publish dumped cartridge ROMs (copyrighted) or third-party test ROMs
+dumped/
+testroms/
+public/dumped-rom.gb
+*.gb
+*.gbc
+*.sav
+
+# keep the built core (prebuilt for out-of-the-box `npm run serve`)
+!public/gb_core.wasm
+
+.DS_Store
+*.log
